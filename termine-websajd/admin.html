@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Rezervime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Admin Rezervime</h1>
+
+    <div id="loginPanel">
+      <label>Fjalekalimi</label>
+      <input type="password" id="adminPass" placeholder="Fjalekalimi" />
+      <button id="adminLoginBtn">Hyr</button>
+    </div>
+
+    <div id="adminPanel" class="hidden">
+      <div class="admin-actions">
+        <input type="date" id="filterDate" />
+        <button id="refreshBtn">Rifresko</button>
+      </div>
+      <div id="adminStatus" class="hint hidden"></div>
+      <div class="block-panel">
+        <h2>Menaxho oraret</h2>
+        <div class="block-controls">
+          <div>
+            <label>Berberi</label>
+            <select id="blockBarber"></select>
+          </div>
+          <div>
+            <label>Data</label>
+            <input type="date" id="blockDate" />
+          </div>
+          <button id="loadBlockSlotsBtn" type="button">Shfaq oraret</button>
+        </div>
+        <div id="blockStatus" class="hint hidden"></div>
+        <div class="block-actions">
+          <button id="blockDayBtn" type="button">Blloko diten</button>
+        </div>
+        <div id="blockSlots" class="slots admin-slots"></div>
+        <div class="legend">
+          <span class="legend-item"><span class="legend-box free"></span> Lire (klik blloko)</span>
+          <span class="legend-item"><span class="legend-box booked"></span> Rezervuar</span>
+          <span class="legend-item"><span class="legend-box blocked"></span> Bllokuar (klik zhblloko)</span>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Ora</th>
+              <th>Berberi</th>
+              <th>Emri</th>
+              <th>Telefoni</th>
+            </tr>
+          </thead>
+          <tbody id="adminTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

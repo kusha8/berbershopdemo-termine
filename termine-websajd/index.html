@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbershop Rezervime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="hero">
+      <img src="./images/LuxCut Barbershop emblem design.png" alt="Berbershop" class="hero-img" />
+      <div class="hero-text">
+        <h1>Miresevini te Berbershop Filani</h1>
+      </div>
+    </div>
+
+    <label>1. Zgjedh berberin</label>
+    <div id="barberButtons" class="barber-buttons">
+      <button type="button" class="barber-btn" data-barber="Ardit">Ardit</button>
+      <button type="button" class="barber-btn" data-barber="Flamur">Flamur</button>
+      <button type="button" class="barber-btn" data-barber="Trim">Trim</button>
+    </div>
+
+    <div id="pickBarberHint" class="hint">Zgjedh berberin poshte per te pare oraret.</div>
+
+    <div id="availabilitySection" class="hidden">
+      <label>2. Zgjedh daten</label>
+      <input type="date" id="datePicker" />
+
+      <h2>Orari</h2>
+      <div id="slots" class="slots"></div>
+
+      <div id="formArea" class="form hidden">
+        <h3>Ploteso te dhenat</h3>
+        <input type="text" id="name" placeholder="Emri" required />
+        <input type="tel" id="phone" inputmode="numeric" pattern="[0-9]{3} [0-9]{3} [0-9]{3}" placeholder="Nr. tel" required />
+        <button id="bookBtn">Rezervo Terminin</button>
+      </div>
+    </div>
+
+    <div class="admin-link"><a href="admin.html">Admin</a></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
